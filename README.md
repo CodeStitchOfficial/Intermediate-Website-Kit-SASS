@@ -222,6 +222,7 @@ The kit is made to support deployment to Netlify out-of-the-box, enabled through
 #### package.json and package-lock.json
 
 Standard NodeJS package files, containing the dependencies needed for the project to work. The only things worth noting are the `watch:*` and `build:*` scripts in `package.json`. When `npm start` is used, `watch:eleventy` and `watch:cms` (a local Decap CMS proxy server) are run in parallel, with the environment variable `ELEVENTY_ENV` set to `DEV`. When `npm run build` is used, the `ELEVENTY_ENV` variable is set to `PROD`.
+ The local CMS proxy only accepts connections from your own machine (`localhost`). To open the CMS from another device or a cloud preview such as Codespaces, set `BIND_HOST=0.0.0.0` and `ORIGIN` (the URL you open the CMS from) in a `.env` file. Only do this on a network you trust, as the proxy has no authentication.
 
 You may notice around the project (e.g., `./src/config/processors/javascript.js`, `./src/config/processors/sass.js`, and `.eleventy.js`) that there is reference to an `isProduction` variable. This is used to control some functionality that is only run while the website is "in production". For example, when `npm run build` is used, we can assume the website is deployed to a live domain, so we can do things like minify the code. This allows comments to be shown in the dev tools while you're actively working on the site but have them removed, and the code minified, for the smallest file sizes and most efficiency when you deploy it.
 
