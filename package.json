@@ -27,7 +27,7 @@
 	},
 	"homepage": "https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-SASS#readme",
 	"engines": {
-		"node": ">=20.0.0"
+		"node": ">=22.23.4"
 	},
 	"dependencies": {
 		"@11ty/eleventy": "^3.1.8",
