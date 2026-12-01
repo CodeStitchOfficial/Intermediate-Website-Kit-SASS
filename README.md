@@ -64,7 +64,7 @@ An example website is also provided, with easy substitution of website sections 
 
 ## Prerequisites
 
-> **Requires Node 20** or later. Check your version with `node -v`.
+> **Requires Node 22.23.4** or later. Check your version with `node -v`.
 
 <a name="must-knows"></a>
 
