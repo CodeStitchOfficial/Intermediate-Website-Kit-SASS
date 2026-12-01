@@ -43,5 +43,10 @@
       matchPackageNames: ['cssnano'],
       allowedVersions: '<8.0.0',
     },
+    {
+      description: 'Never touch engines.node: it is the minimum Node version the kit supports, kept in sync with README and netlify.toml by hand',
+      matchDepTypes: ['engines'],
+      enabled: false,
+    },
   ],
 }
